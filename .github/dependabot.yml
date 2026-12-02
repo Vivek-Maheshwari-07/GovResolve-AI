@@ -1,13 +1,18 @@
+# Version-update PRs are switched off on purpose: with a limit of 0, Dependabot
+# stops opening `dependabot/*` branches and PRs. Security alerts and security
+# updates are a separate GitHub setting and are not affected by this file.
+# To turn version updates back on, raise the limits (e.g. 5) and set a schedule.
 version: 2
 updates:
   - package-ecosystem: pip
     directory: /requirements
-    schedule: { interval: weekly }
-    open-pull-requests-limit: 5
+    schedule: { interval: monthly }
+    open-pull-requests-limit: 0
   - package-ecosystem: npm
     directory: /frontend
-    schedule: { interval: weekly }
-    open-pull-requests-limit: 5
+    schedule: { interval: monthly }
+    open-pull-requests-limit: 0
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: monthly }
+    open-pull-requests-limit: 0
